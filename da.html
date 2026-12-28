@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="En praktisk kogebog for begyndere: planlæg, byg og afprøv din egen Android- eller iOS-app med AI og React Native.">
+  <meta name="theme-color" content="#132934">
+  <title>The AI App Development Cookbook – dansk udgave</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="en" href="index.html">
+</head>
+<body>
+<a class="skip" href="#main">Gå til indhold</a>
+<header>
+  <div class="wrap top">
+    <a class="brand" href="da.html">The AI App Development Cookbook</a>
+    <nav aria-label="Hovednavigation">
+      <a href="#method">Metode</a>
+      <a href="#validation">Afprøvning</a>
+      <a href="#downloads">Downloads</a>
+      <div class="languages" role="group" aria-label="Sprog">
+        <a href="index.html" lang="en" hreflang="en">EN</a>
+        <a href="da.html" lang="da" hreflang="da" aria-current="page">DA</a>
+      </div>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div>
+      <p class="edition">Version 0.6.1 · 28. december 2026</p>
+      <h1 id="hero-title">Du designer.<br>AI koder.<br><span>Du bygger.</span></h1>
+      <p class="lead">En praktisk kogebog til dig, der vil lave din egen mobilapp med AI. Fra idé til installeret app – uden forudgående programmeringserfaring.</p>
+      <p class="subtitle">React Native · Android først · iOS med Xcode</p>
+      <div class="actions">
+        <a class="button" href="https://raw.githubusercontent.com/donvoorhies/app_cookbook/main/AI_App_Development_Cookbook_v0.6.1_DA_KORREKTUR.pdf" hreflang="da">Hent dansk PDF</a>
+        <a class="button secondary" href="https://raw.githubusercontent.com/donvoorhies/app_cookbook/main/AI_App_Development_Cookbook_v0.6.1.pdf" hreflang="en" lang="en">English PDF</a>
+      </div>
+      <p class="small">99 sider · Fri adgang og download</p>
+    </div>
+    <figure class="book">
+      <img src="assets/cover-da.webp" width="804" height="1137" alt="Forsiden af The AI App Development Cookbook, dansk korrekturudgave 0.6.1">
+      <figcaption>Den danske udgave · v0.6.1</figcaption>
+    </figure>
+  </section>
+  <section class="band" id="method" aria-labelledby="method-title">
+    <div class="wrap">
+      <h2 id="method-title">Du har styringen.</h2>
+      <ol class="steps" role="list">
+<li><span class="ordinal" aria-hidden="true">01</span><h3>Planlæg</h3><p>Fastlæg formål, målgruppe, funktioner og brugerflade. Brug skitser eller skærmbilleder til at beskrive designet.</p></li>
+<li><span class="ordinal" aria-hidden="true">02</span><h3>Instruér</h3><p>Giv AI klare krav. Godkend implementeringsplanen, før AI genererer kode.</p></li>
+<li><span class="ordinal" aria-hidden="true">03</span><h3>Byg</h3><p>Følg kommandoklyngerne til din computer. Byg selv appen, og installer den.</p></li>
+<li><span class="ordinal" aria-hidden="true">04</span><h3>Afprøv</h3><p>Kontrollér appen i forhold til dine oprindelige krav. Støt dig til faktiske testresultater, ikke løfter.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section class="section wrap example" aria-labelledby="example-title">
+    <figure class="shot">
+      <img src="assets/mic-android.webp" width="658" height="1536" alt="MIC på en Android-telefon, hvor én centimeter omregnes til 0,39370079 tommer" loading="lazy">
+      <figcaption>Faktisk Android-skærmbillede, 27. december 2026.</figcaption>
+    </figure>
+    <div>
+      <h2 id="example-title">Fra idé til fungerende app.</h2>
+      <p>MIC (Metric / Imperial Converter) er bogens gennemgående øvelsesapp: en lille offline-omregner til længde, masse, temperatur og væskemål.</p>
+      <ul><li>Planlæg brugerflade og funktioner, før du beder AI om kode.</li>
+<li>Få komplette filer fra ChatGPT eller Claude, eller brug den medfølgende referencekode.</li>
+<li>Byg en Android-APK, eller kør iOS-projektet i Xcode.</li>
+<li>Afprøv resultatet på den relevante platform.</li>
+</ul>
+      <p class="small">Referencekoden er bevidst fastholdt på v0.4.1. Den er ikke et komplet React Native-projekt; kogebogen viser, hvordan du opretter projektet og bruger filerne.</p>
+    </div>
+  </section>
+  <section class="section wrap" id="validation" aria-labelledby="validation-title">
+    <h2 id="validation-title">Hvad er faktisk afprøvet?</h2>
+    <p class="intro">Bogen blev redaktionelt godkendt den 28. december 2026. Den tekniske afprøvning blev gennemført med rettelser og hjælp undervejs; denne udgave er ikke afprøvet fra start til slut.</p>
+    <div class="platforms">
+<div class="platform"><h3>Windows → Android</h3><div><strong>Bygget og installeret</strong><p>TypeScript-kontrol, 31 beregningstest, Jest, kompilering, kontrol af APK-signatur, grundlæggende opstart og omregning.</p></div></div>
+<div class="platform"><h3>Ubuntu → Android</h3><div><strong>Bygget og installeret</strong><p>De samme automatiserede test bestod. APK’en fra Ubuntu opdaterede appen, der tidligere var installeret fra Windows.</p></div></div>
+<div class="platform"><h3>macOS → iOS</h3><div><strong class="pending">Kun simulator</strong><p>José L. Alejandro kørte MIC i Xcodes iPhone-simulator med hjælp fra Copilot. Installation på fysisk iPhone, signering og fuld afprøvning er ikke verificeret.</p></div></div>
+<div class="platform"><h3>macOS → Android</h3><div><strong class="pending">Ikke afprøvet</strong><p>Kogebogen har et separat Android-forløb til Mac-brugere. Det er ikke afprøvet i praksis.</p></div></div>
+    </div>
+    <p class="note">Android-afprøvningerne anvendte et eksisterende udviklingsmiljø eller ekstra udviklingsværktøjer. Fuld afprøvning på telefonen, tastatur, mørk tilstand og offlinebrug er ikke dokumenteret. Offentlig distribution og appbutikker er ikke afprøvet.</p>
+  </section>
+  <section class="section downloads" id="downloads" aria-labelledby="download-title">
+    <div class="wrap">
+      <h2 id="download-title">Hent kogebogen og de tilhørende filer.</h2>
+      <p class="intro">Vælg dit sprog. Du behøver ikke at kende Git for at hente bogen eller eksempelfilerne.</p>
+      <div class="files">
+<article class="file"><h3>Dansk udgave</h3><p>PDF · 99 sider · v0.6.1 (sprogligt revideret)</p><a href="https://raw.githubusercontent.com/donvoorhies/app_cookbook/main/AI_App_Development_Cookbook_v0.6.1_DA_KORREKTUR.pdf" hreflang="da">Hent dansk PDF</a></article>
+<article class="file"><h3>English edition</h3><p>PDF · 99 pages · v0.6.1</p><a href="https://raw.githubusercontent.com/donvoorhies/app_cookbook/main/AI_App_Development_Cookbook_v0.6.1.pdf" hreflang="en">Download English PDF</a></article>
+<article class="file"><h3>MIC-referencekode</h3><p>ZIP · v0.4.1 · tre kilde- og testfiler</p><a href="https://raw.githubusercontent.com/donvoorhies/app_cookbook/main/MIC_Reference_Source_v0.4.1.zip">Hent kildekode (ZIP)</a></article>
+<article class="file"><h3>Dansk AI-prompt</h3><p>TXT · v0.6.1 · begge promptafsnit i én fil</p><a href="https://raw.githubusercontent.com/donvoorhies/app_cookbook/main/MIC_AI_Prompt_v0.6.1_DA.txt">Hent prompt</a></article>
+      </div>
+      <p class="intro small">Den engelske prompt står på s. 16–19. Den samlede v0.6.1-følgepakke med kommandofiler kan endnu ikke hentes her.</p>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap foot">
+    <div>
+      <p><strong>Koncept og redaktion: Don W. Voorhies</strong></p>
+      <p>Manuskript udviklet med ChatGPT. Teknisk AI-gennemgang ved Claude. En særlig tak til José L. Alejandro for hans uvurderlige hjælp med iOS-afprøvningen, med støtte fra Copilot.</p>
+      <p>Se bogens redaktionelle bemærkninger og licensvilkår. Micrositet ændrer ikke disse vilkår.</p>
+    </div>
+    <nav aria-label="Projektlinks">
+      <a href="https://donvoorhies.github.io/">Dons portfolio</a>
+      <a href="https://github.com/donvoorhies/app_cookbook">Projekt på GitHub</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
